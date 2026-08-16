@@ -67,6 +67,14 @@ Pictory AI specializes in transforming text articles, scripts, or blog posts int
 
 Users can edit scenes individually, swap stock footage, adjust timing, and customize branding elements. The text-based editing interface allows trimming by simply deleting words from transcripts. Pictory handles both short social clips and longer content pieces, with the free trial supporting three videos up to 5 minutes each. The tool works best for content marketers converting written material into visual formats quickly.
 
+## **[videos.social](https://videos.social/?utm_source=dezgzk983-ai-video-generators&utm_medium=directory&utm_campaign=listing-wave-d)**
+
+Blog, PDF, and prompt to editable faceless video. Start free — 1 render included.
+
+videos.social turns blogs, PDFs, and prompts into editable faceless videos. You get a script, scenes, and voiceover you can change instead of a locked one-shot render. Packs start at $10. 1 credit = 1 render.
+
+The free start is one render so a creator can check the export before buying credits. It sits next to Pictory for marketers who want reusable long-form content as short video without booking a shoot.
+
 ## **[Descript](https://www.descript.com)**
 
 Text-based video editor combining transcription, AI cleanup, and multitrack production.
